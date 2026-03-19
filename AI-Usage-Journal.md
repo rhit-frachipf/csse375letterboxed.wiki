@@ -1,0 +1,8 @@
+This page describes how we completed objectives by using AI tools:
+The shared and agreed upon AI tool we will be using is Copilot's Claude Haiku 4.5.
+
+2/13/2026 - Peter:
+Asked LLM to create some JUnit Tests for the server.py file to ensure proper functionality. It provided well documented and comprehensive tests.
+
+3/19/2026 - Peter:
+Asked LLM to identify Bad Code Smells for M1 Objective 3. It properly found plenty of code smells for us to document and look into.
