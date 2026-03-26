@@ -1,1 +1,2 @@
-Welcome to the csse375letterboxed wiki!
+Bad Code Smells Identified from Original Project:
+
