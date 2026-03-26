@@ -6,3 +6,6 @@ Asked LLM to create some JUnit Tests for the server.py file to ensure proper fun
 
 3/19/2026 - Peter:
 Asked LLM to identify Bad Code Smells for M1 Objective 3. It properly found plenty of code smells for us to document and look into.
+
+3/26/2026 - Peter:
+In order to help identify bad code smells, I asked the AI the following prompt: Identify some bad code smells within this project from the following list of smells and give me a documented list of the most important refactoring that need to happen from it
