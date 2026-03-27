@@ -1,10 +1,10 @@
-#Future Features:
+# Future Features:
 1) When searching, display first available options for what has already been typed in the search bar, and allow those options to be selected
 2) When viewing a movie, you can see other users ratings of the movie
 3) View other users watchlists and rated movies
 4) Allow for written reviews along with the star reviews
 
-#Bad Code Smells and Prioritized Refactorings Identified from Original Project (With Help From AI):
+# Bad Code Smells and Prioritized Refactorings Identified from Original Project (With Help From AI):
 
 The biggest problems are structural, not stylistic. Both the backend and frontend rely too heavily on shared global state, which makes the code fragile and spreads changes across too many places.
 
