@@ -9,3 +9,6 @@ Asked LLM to identify Bad Code Smells for M1 Objective 3. It properly found plen
 
 3/26/2026 - Peter:
 In order to help identify bad code smells, I asked the AI the following prompt: Identify some bad code smells within this project from the following list of smells and give me a documented list of the most important refactoring that need to happen from it
+
+3/27/2026 - Peter:
+After getting the list of bad code smells from the AI, I asked it to begin refactoring and I verified that the proper changes were made and the app continued to work properly.
