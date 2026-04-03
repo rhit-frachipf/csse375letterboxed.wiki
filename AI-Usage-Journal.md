@@ -18,3 +18,6 @@ In order to show available options, I asked CoPilot how to search for multiple f
 
 4/2/2026 - Veer:
 I asked CoPilot to write some tests for the new feature.
+
+3/30/2026 - Peter:
+Had Copilot implement the written reviews for movies and save them for individual users on a pickle database. It implemented it cleanly and well and after debugging some of its code a few times, it worked perfectly.
