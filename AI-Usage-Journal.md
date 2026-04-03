@@ -14,4 +14,7 @@ In order to help identify bad code smells, I asked the AI the following prompt: 
 After getting the list of bad code smells from the AI, I asked it to begin refactoring and I verified that the proper changes were made and the app continued to work properly.
 
 4/1/2026 - Veer:
-In order to show available options, I asked CoPilot how to search for multiple films using the API. I also asked it to write some tests for the new feature.
+In order to show available options, I asked CoPilot how to search for multiple films using the API. 
+
+4/2/2026 - Veer:
+I asked CoPilot to write some tests for the new feature.
