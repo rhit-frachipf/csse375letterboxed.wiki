@@ -27,3 +27,6 @@ I had Copilot reformat my Milestone 2 Report/Summary to make it more readable.
 
 4/9/2026 - Peter:
 Had copilot help write me characterization tests and mock GUI/script tests to simulate user interaction and verify proper functionality
+
+4/10/2026 - Peter:
+Asked copilot for help with extending the mock and DOM to prepare for the next 2 features we will be adding to be able to properly test them
