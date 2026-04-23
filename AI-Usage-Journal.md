@@ -30,3 +30,6 @@ Had copilot help write me characterization tests and mock GUI/script tests to si
 
 4/10/2026 - Peter:
 Asked copilot for help with extending the mock and DOM to prepare for the next 2 features we will be adding to be able to properly test them
+
+4/23/2026 - Peter:
+Asked copilot for help adding new features. It successfully added the ability to view movie recommendations, the ability to lookup a users info based on their username, and added some sample data for new users. It properly tested all of the changes.
