@@ -33,3 +33,6 @@ Asked copilot for help with extending the mock and DOM to prepare for the next 2
 
 4/23/2026 - Peter:
 Asked copilot for help adding new features. It successfully added the ability to view movie recommendations, the ability to lookup a users info based on their username, and added some sample data for new users. It properly tested all of the changes.
+
+4/23/2026 - Peter:
+Had AI reformat draft Milestone 3 report to make it more readable and more of a summary
