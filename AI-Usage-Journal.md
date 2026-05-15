@@ -36,3 +36,6 @@ Asked copilot for help adding new features. It successfully added the ability to
 
 4/23/2026 - Peter:
 Had AI reformat draft Milestone 3 report to make it more readable and more of a summary
+
+5/14/2026 - Veer: 
+Had AI generate additional test files to test in Q4 of Lisa Crispin’s test quadrants
